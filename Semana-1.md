@@ -19,7 +19,7 @@ Por tanto, para nuestro problema lo primero que harás será obtener los tiempos
 
 
 ### Notas
-[modelo de tierra](https://github.com/Elodoin/practicas_sergio/blob/main/utils_sergio/canary.prm) las tres primeras columnas son de control, la cuarta son las velocidades, la quinta son las profundidades de las capas y la quinta es la relación (R) entre Vp y Vs, es decir: Vp = R * Vs. Por tanto, conociendo este ratio y sabiendo que las dos ondas tienen el mismo recorrido, puedes obtener el tiempo teórico que tarda la onda S en llegar a una estación desde un punto dado, conociendo el tiempo de la onda P: Tp = R * Ts
+En el fichero del [modelo de tierra](https://github.com/Elodoin/practicas_sergio/blob/main/utils_sergio/canary.prm) las tres primeras columnas son de control, la cuarta son las velocidades, la quinta son las profundidades de las capas y la quinta es la relación (R) entre Vp y Vs, es decir: Vp = R * Vs. Por tanto, conociendo este ratio y sabiendo que las dos ondas tienen el mismo recorrido, puedes obtener el tiempo teórico que tarda la onda S en llegar a una estación desde un punto dado, conociendo el tiempo de la onda P: Tp = R * Ts
 
 
 
