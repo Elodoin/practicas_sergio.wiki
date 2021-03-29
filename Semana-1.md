@@ -9,7 +9,7 @@ Por tanto, para nuestro problema lo primero que harás será obtener los tiempos
 
 ***
 
-## Las tareas a realizar son las siguientes: 
+## Tareas a realizar: 
 1. Terminar de leer los temas propuestos
 2. Funcionalizar el programa de los plots y hacer una pull request
 3. Abrir una branch nueva para la funcion de calculo de tiempos de llegada. Puedes poner esa función en el mismo fichero de utils_tempos si te es más cómodo 
