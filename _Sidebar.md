@@ -2,5 +2,5 @@
   - [[Semana 0]]
   - [[Semana 1]]
   - [[Semana 2]]
-- [[Resumen Semanal]]
+- [[Resumen Semanal Sergio]]
   - [[Resumen Semana 2]]
