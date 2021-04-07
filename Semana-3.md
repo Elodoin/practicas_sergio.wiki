@@ -13,3 +13,6 @@ Cuando obtengamos las localizaciones teóricas, las vamos a comparar con las coo
 
 ## 2. Selección de estaciones 
 Añadir al script una función que seleccione las estaciones que están funcionando en un determinado momento. Si te fijas, en el fichero de estaciones todas tienen un momento de inicio y uno de final. El programa debe permitir seleccionar qué estaciones se quieren escoger y en qué fecha.
+
+## 3. Resumen semanal
+Te voy a solicitar que me hagas un resumen escrito los viernes explicando qué has desarrollado / aprendido durante la semana y, en la medida de lo posible, lo referencies al código. Esto me va a servir también para saber si estás entendiendo lo que estamos haciendo además de saber en qué punto estás en cada momento y, te servirá a ti como recopliación para la memoria de prácticas 
