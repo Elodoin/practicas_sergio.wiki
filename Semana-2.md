@@ -7,7 +7,7 @@ Este código tenía dos errores: A la hora de introducir las latitudes y las lon
 
 La función _distancia_ y la función _tiempo_ iteran sobre las k-estaciones que se van a utilizar, por tanto, con una refactorización (reestructuración) de las funciones, se puede realizar este bucle sobre las estaciones una sola vez y ahorrar tiempo de cálculo.
 
-La estructura está bien pensada, la duda que me surge es si no generará complicaciones a la hora de calcular las localizaciones. Como se comenta en el Tema 5 del PDF, para localizar un terremoto necesitamos la posición de las estaciones, y los tiempos de llegada. Para realizar los mapas, vamos a calcular la localización de cada punto en función de los tiempos teóricos que obtienes (variables: OndaP y OndaS).
+La estructura está bien pensada, la duda que me surge es si no generará complicaciones a la hora de calcular las localizaciones. Como se comenta en el Tema 5 del [PDF](https://github.com/Elodoin/practicas_sergio/blob/main/PDFs/ApuntesSismolog_a.pdf), para localizar un terremoto necesitamos la posición de las estaciones, y los tiempos de llegada. Para realizar los mapas, vamos a calcular la localización de cada punto en función de los tiempos teóricos que obtienes (variables: OndaP y OndaS).
 
 Cuando obtengamos las localizaciones teóricas, las vamos a comparar con las coordenadas espaciales que corresponden a cada punto del mallado y así poder establecer un error. Por tanto, vas a tener que poder identificar a qué punto del espacio y a qué estación corresponde cada fase calculada. 
 
