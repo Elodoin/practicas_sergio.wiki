@@ -1,0 +1,6 @@
+- [[Home]]
+  - [[Semana 0]]
+  - [[Semana 1]]
+  - [[Semana 2]]
+- [[Resumen Semanal]]
+  - [[Semana 2]]
