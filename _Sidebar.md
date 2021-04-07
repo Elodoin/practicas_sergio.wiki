@@ -3,4 +3,4 @@
   - [[Semana 1]]
   - [[Semana 2]]
 - [[Resumen Semanal]]
-  - [[Semana 2]]
+  - [[Resumen Semana 2]]
