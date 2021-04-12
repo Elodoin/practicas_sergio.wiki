@@ -1,0 +1,1 @@
+<sup>1</sup> Uso indistintamente el Fases y Ondas, pero en generar me refiero a lo mismo. 
