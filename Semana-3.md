@@ -15,3 +15,7 @@ Actualmente, tienes 2 branchs abiertas [calculo_tempos_2.0](https://github.com/E
 En [Utils_hypoellipse.py](https://github.com/Elodoin/practicas_sergio/blob/calculo_tempos_2.0/utils_sergio/utils_hypoellipse.py) hay varias funciones que nos serán de utilidad. En principio utilizaremos "hypoellipse_format" e "hypoellipse_locator". Debes, para un punto dado, concatenar los string de salida del programa con un "\n" en una sola variable y pasarla como variable de entrada a "hypoellipse_locator". Fijate que la ruta, "hypoellipse_route", sea la correcta donde tienes almacenado este programa. Al ejecutar el script tal y como está generará varios ficheros con el nombre que tenga adjudicada la variable "name_file". 
 
 Prueba a intentar ejecutar el código para las coordenadas del Teide, usando las estaciones de Tenerife para la fecha 01/01/2021 y ver si se ejecuta correctamente y qué resultados dan los ficheros name_file + ".out", namefile + ".sum" y name_file + ".arc"
+
+
+
+<sup>1</sup> Uso indistintamente el Fases y Ondas, pero en general me refiero a lo mismo. 
