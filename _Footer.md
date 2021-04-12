@@ -1,1 +1,0 @@
-<sup>1</sup> Uso indistintamente el Fases y Ondas, pero en general me refiero a lo mismo. 
