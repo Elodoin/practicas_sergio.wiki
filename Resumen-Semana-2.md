@@ -1,0 +1,2 @@
+El lunes de la semana 2 me dedique a rehacer el código que había realizado en la semana 1, ya que debido a un fallo mío usando GitHub Desktop borre todo lo que tenia avanzado prácticamente. El martes y el miércoles no avance mucho ya que estaba de viaje en Suecia, pero comencé con la escritura del código para el calculo de las distancias y los tiempos de las estaciones sísmicas a cada punto del mapa. También repase los temas 5 y 6 de los apuntes de sismología.
+El jueves y el viernes fueron vacaciones de semana santa. 
