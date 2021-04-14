@@ -4,4 +4,4 @@
   - [[Semana 2]]
   - [[Semana 3]]
 - [[Resumen Semanal de Sergio]]
-  - [[Resumen Semana 2]]
+  - [[Resumen Semana 1]]
