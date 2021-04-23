@@ -5,3 +5,5 @@
   - [[Semana 3]]
 - [[Resumen Semanal de Sergio]]
   - [[Resumen Semana 1]]
+  - [[Resumen Semana 2]]
+  - [[Resumen Semana 3]]
