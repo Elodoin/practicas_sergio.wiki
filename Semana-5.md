@@ -1,6 +1,6 @@
 # 26 - 30 de Abril
 
-**_Nota importante sobre hypoellipse: _**
+**Nota importante sobre hypoellipse:**
 Las estaciones que se van a usar se deben poner en orden alfabético, si no hypoellipse no las usa para localizar. (Es una basura, lo sé)
 
 
